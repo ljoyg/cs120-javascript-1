@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HW2 JS1</title>
+    <script>
+        window.onload = function () {
+            first_name = prompt('What is your first name?')
+            last_name = prompt('What is your last name?')
+            alert('Your name is ' + first_name + ' ' + last_name)
+            kids = Number(prompt('How many children do you have?', 0))
+            format = ''
+            if (kids == 1) {
+                kids = String(kids)
+                format = ' child.'
+            } else {
+                kids = String(kids)
+                format = ' children.'
+            }
+            document.writeln('You have ' + kids + format + "<br />")
+        }
+    </script>
+</head>
+<body>
+</body>
+</html>

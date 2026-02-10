@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HW2 JS4</title>
+</head>
+<body>
+    <script>
+        n1 = Number(prompt('Please enter a number.'), 0)
+        n2 = Number(prompt('Please enter another number.'), 0)
+        arr = []
+        total = 0;
+        for (i=n1; i <= n2; i++) {
+            if (i % 2 != 0) {
+                arr.push(i);
+                total += i;
+            }
+        }
+        document.writeln('Odd numbers in range: ' + arr + '<br>');
+        document.writeln('Sum of odd numbers: ' + total);
+    </script>
+</body>
+</html>
